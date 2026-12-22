@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/aesw_raw/
+data/cite_sentences.jsonl
+data/plos_*.jsonl
+results/*
+!results/.gitkeep
+*.pdf
+*.png
+*.docx
+.env
