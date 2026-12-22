@@ -11,7 +11,7 @@ and the code that follows each citation verb from the source to the edited sente
 
 | File | Model | Setting |
 |---|---|---|
-| opus56 | claude-opus-5-6 | default temperature, adaptive reasoning, low effort |
+| opus55 | claude-opus-5-5 | default temperature, adaptive reasoning, low effort |
 | sonnet55 | claude-sonnet-5-5 | default temperature |
 | haiku55 | claude-haiku-5-5 | default temperature |
 | gemma4 | google/gemma-4-31B-it | temperature 0 |
@@ -19,7 +19,7 @@ and the code that follows each citation verb from the source to the edited sente
 | llama33 | meta-llama/Llama-3.3-70B-Instruct | temperature 0 |
 | commanda | CohereLabs/c4ai-command-a-03-2025 | temperature 0 |
 
-The replies were collected in December 2026. Three requests to claude-opus-5-6 were declined and are missing.
+The replies were collected in December 2026.
 
 ## Code
 The verb list is in `code/lexicon.py` and the verb classes are in `code/hyland.py`.

@@ -13,7 +13,7 @@ done={(j["id"],j["p"]) for j in map(json.loads,open(out,encoding="utf-8"))} if o
 if kind=="claude":
     import anthropic; cl=anthropic.Anthropic(api_key=key("ANTHROPIC_API_KEY"),max_retries=5,timeout=90)
     def call(q):
-        kw=dict(max_tokens=2000,extra_body={"output_config":{"effort":"low"}}) if toff=="adaptive" else dict(max_tokens=400)   # Opus 5.6 has no other thinking setting
+        kw=dict(max_tokens=2000,extra_body={"output_config":{"effort":"low"}}) if toff=="adaptive" else dict(max_tokens=400)   # Opus 5.5 has no other thinking setting
         m=cl.messages.create(model=model,thinking={"type":toff},messages=[{"role":"user","content":q}],**kw)
         if m.stop_reason!="end_turn": raise RuntimeError("stop "+str(m.stop_reason))
         return "".join(b.text for b in m.content if b.type=="text").strip(),m.usage.input_tokens,m.usage.output_tokens

@@ -6,7 +6,7 @@ from extract2 import nlp, verbs, prep, CITE
 from align2 import fate
 from lexicon import LEX
 R = Path(__file__).resolve().parent.parent
-M = ["opus56", "sonnet55", "haiku55", "llama33", "gemma4", "commanda", "qwen25"]
+M = ["opus55", "sonnet55", "haiku55", "llama33", "gemma4", "commanda", "qwen25"]
 WRITER = {"note", "mention", "say", "hold"}                        # writer's own comments unless a source is the subject
 def valid(v): return v["integral"] or v["lemma"] not in WRITER
 def clean(t):

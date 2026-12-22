@@ -8,7 +8,7 @@ from lexicon import LEX
 R = Path(__file__).resolve().parent.parent
 rec = [json.loads(l) for l in open(R/"results"/"records.jsonl", encoding="utf-8")]
 F = json.load(open(R/"results"/"verb_freq.json")); vf = F["verbs"]
-M = ["opus56", "sonnet55", "haiku55", "gemma4", "qwen25", "llama33", "commanda"]
+M = ["opus55", "sonnet55", "haiku55", "gemma4", "qwen25", "llama33", "commanda"]
 rng = np.random.default_rng(1); out = {}
 def ci(rs, f):
     by = collections.defaultdict(lambda: [0, 0])
